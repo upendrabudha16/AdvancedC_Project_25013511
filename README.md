@@ -35,4 +35,8 @@ A comprehensive menu-driven C program for restaurant order management with prede
 
 ### Compile the program:
 ```bash
+
+For more details visit:
+https://github.com/upendrabudha16/AdvancedC_Project_25013511.git
+
 gcc -o restaurant main.c order.c fileops.c
